@@ -46,7 +46,7 @@ export function MachineryGrid() {
                 />
               ) : null}
               <div className="flex items-start gap-4 p-6">
-                <span className="grid h-12 w-12 shrink-0 place-items-center rounded bg-primary/10 text-primary transition-all duration-300 group-hover:bg-primary group-hover:text-primary-foreground group-hover:scale-110">
+                <span className="icon-3d grid h-13 w-13 shrink-0 place-items-center">
                   <IconComponent className="h-6 w-6" aria-hidden />
                 </span>
                 <div>

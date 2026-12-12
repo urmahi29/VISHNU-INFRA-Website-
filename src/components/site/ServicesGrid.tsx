@@ -37,7 +37,7 @@ export function ServicesGrid({ detailed = false }: { detailed?: boolean }) {
                 />
               ) : null}
               <div className="flex flex-1 flex-col p-7">
-                <span className="grid h-14 w-14 place-items-center bg-accent text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
+                <span className="icon-3d grid h-14 w-14 place-items-center">
                   <Icon className="h-7 w-7" aria-hidden />
                 </span>
                 <h3 className="mt-5 text-xl uppercase transition-colors group-hover:text-primary">

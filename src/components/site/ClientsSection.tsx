@@ -20,8 +20,10 @@ export function ClientsSection() {
         <div className="mx-auto mt-11 grid max-w-2xl gap-5 sm:grid-cols-2">
           {entries.map((entry, i) => (
             <Reveal key={entry.label} delay={i * 110}>
-              <div className="flex h-full items-center gap-4 border border-border bg-secondary px-7 py-7">
-                <entry.icon className="h-8 w-8 shrink-0 text-primary" aria-hidden />
+              <div className="group flex h-full items-center gap-4 border border-border bg-secondary px-7 py-7 transition-colors hover:border-primary/50">
+                <span className="icon-3d grid h-13 w-13 shrink-0 place-items-center">
+                  <entry.icon className="h-6 w-6" aria-hidden />
+                </span>
                 <p className="font-display text-lg font-semibold uppercase tracking-[0.14em]">
                   {entry.label}
                 </p>

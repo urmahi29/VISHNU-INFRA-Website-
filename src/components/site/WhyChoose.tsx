@@ -40,8 +40,8 @@ export function WhyChoose() {
             {whyChooseUs.map((item, i) => {
               const Icon = iconMap[item.icon];
               return (
-                <Reveal as="li" key={item.title} delay={i * 90} className="flex gap-5">
-                  <span className="grid h-14 w-14 shrink-0 place-items-center border border-primary/40 bg-primary/10 text-primary">
+                <Reveal as="li" key={item.title} delay={i * 90} className="group flex gap-5">
+                  <span className="icon-3d-dark grid h-14 w-14 shrink-0 place-items-center">
                     <Icon className="h-6 w-6" aria-hidden />
                   </span>
                   <div>
