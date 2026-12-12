@@ -29,8 +29,20 @@ import galleryRoad4 from "@/assets/gallery-road-4.jpg";
 import galleryMachinery1 from "@/assets/gallery-machinery-1.jpg";
 import galleryMachinery2 from "@/assets/gallery-machinery-2.jpg";
 import galleryMachinery3 from "@/assets/gallery-machinery-3.jpg";
+import galleryMachinery4 from "@/assets/gallery-machinery-4.jpg";
+import galleryMachinery5 from "@/assets/gallery-machinery-5.jpg";
+import galleryMachinery6 from "@/assets/gallery-machinery-6.jpg";
+import galleryMachinery7 from "@/assets/gallery-machinery-7.jpg";
+import galleryMachinery8 from "@/assets/gallery-machinery-8.jpg";
+import galleryMachinery9 from "@/assets/gallery-machinery-9.jpg";
+import galleryMachinery10 from "@/assets/gallery-machinery-10.jpg";
+import galleryMachinery11 from "@/assets/gallery-machinery-11.jpg";
+import galleryMachineryAmmannRoller from "@/assets/gallery-machinery-ammann-roller.jpg";
+import gallerySite1 from "@/assets/gallery-site-1.jpg";
+import gallerySite2 from "@/assets/gallery-site-2.jpg";
 import galleryInfra1 from "@/assets/gallery-infra-1.jpg";
 import galleryInfra2 from "@/assets/gallery-infra-2.jpg";
+import galleryInfra3 from "@/assets/gallery-infra-3.jpg";
 
 export const images = {
   heroHighway,
@@ -56,8 +68,20 @@ export const images = {
   galleryMachinery1,
   galleryMachinery2,
   galleryMachinery3,
+  galleryMachinery4,
+  galleryMachinery5,
+  galleryMachinery6,
+  galleryMachinery7,
+  galleryMachinery8,
+  galleryMachinery9,
+  galleryMachinery10,
+  galleryMachinery11,
+  galleryMachineryAmmannRoller,
+  gallerySite1,
+  gallerySite2,
   galleryInfra1,
   galleryInfra2,
+  galleryInfra3,
 };
 
 export const company = {
@@ -443,6 +467,84 @@ export const gallery: {
     src: projectExpressway,
     alt: "Aerial view of a multi-lane expressway with a bridge flyover",
     category: "Infrastructure Work",
+    placeholder: false,
+  },
+  {
+    src: galleryMachineryAmmannRoller,
+    alt: "Ammann ARS 110.2 vibratory soil compactor road roller on road construction site",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: mahobaBypass,
+    alt: "Active highway bypass construction corridor with JCB excavator, tipper truck, dozers and site crew",
+    category: "Project Sites",
+    placeholder: false,
+  },
+  {
+    src: galleryInfra3,
+    alt: "Elevated highway viaduct piers under construction alongside active road corridor",
+    category: "Infrastructure Work",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery4,
+    alt: "Heavy multi-axle tipper truck with raised hydraulic dump body at construction yard",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery5,
+    alt: "SANY motor grader transported on heavy flatbed trailer for project deployment",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery6,
+    alt: "Eicher heavy tipper truck parked at construction site yard",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery7,
+    alt: "Loaded Eicher tipper truck hauling earth across construction site",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery8,
+    alt: "Tipper trucks and CAT heavy compactor operating together on earthwork site",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery9,
+    alt: "TATA and BharatBenz heavy tipper trucks loaded with soil on project site",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: gallerySite1,
+    alt: "Fleet of TATA and BharatBenz tipper trucks hauling material along project haul road",
+    category: "Project Sites",
+    placeholder: false,
+  },
+  {
+    src: gallerySite2,
+    alt: "Kobelco excavator loading excavated earth into TATA tipper truck at active site",
+    category: "Project Sites",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery10,
+    alt: "Kobelco SK 380XD hydraulic excavator operating at earthwork site",
+    category: "Machinery",
+    placeholder: false,
+  },
+  {
+    src: galleryMachinery11,
+    alt: "Loaded BharatBenz tipper truck transporting earth along project site road",
+    category: "Machinery",
     placeholder: false,
   },
 ];
