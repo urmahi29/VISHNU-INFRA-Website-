@@ -612,8 +612,12 @@ export const projectTypes = [
   "Other",
 ] as const;
 
-export const partnerBrands = [
-  { name: "BharatBenz", logo: brandBharatBenz },
+export const partnerBrands: readonly {
+  name: string;
+  logo: string;
+  subLabel?: { light: string; bold: string };
+}[] = [
+  { name: "BharatBenz", logo: brandBharatBenz, subLabel: { light: "BHARAT", bold: "BENZ" } },
   { name: "Kobelco", logo: brandKobelco },
   { name: "L&T (Larsen & Toubro)", logo: brandLnt },
   { name: "HAMM", logo: brandHamm },

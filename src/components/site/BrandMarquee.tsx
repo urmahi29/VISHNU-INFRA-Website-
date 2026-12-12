@@ -36,13 +36,31 @@ export function BrandMarquee() {
                   key={`${dup}-${brand.name}`}
                   className="flex h-16 shrink-0 items-center justify-center px-2"
                 >
-                  <img
-                    src={brand.logo}
-                    alt={dup === 0 ? brand.name : ""}
-                    title={brand.name}
-                    loading="lazy"
-                    className="h-10 w-auto max-w-[145px] object-contain transition-transform duration-300 hover:scale-105 sm:h-12 sm:max-w-[175px]"
-                  />
+                  {brand.subLabel ? (
+                    <div
+                      title={brand.name}
+                      className="flex flex-col items-center justify-center gap-1 transition-transform duration-300 hover:scale-105"
+                    >
+                      <img
+                        src={brand.logo}
+                        alt={dup === 0 ? brand.name : ""}
+                        loading="lazy"
+                        className="h-9 w-9 object-contain sm:h-10 sm:w-10"
+                      />
+                      <span className="font-sans text-[10px] leading-none tracking-[0.2em] text-foreground uppercase sm:text-[11px]">
+                        <span className="font-medium">{brand.subLabel.light}</span>
+                        <span className="font-extrabold">{brand.subLabel.bold}</span>
+                      </span>
+                    </div>
+                  ) : (
+                    <img
+                      src={brand.logo}
+                      alt={dup === 0 ? brand.name : ""}
+                      title={brand.name}
+                      loading="lazy"
+                      className="h-10 w-auto max-w-[145px] object-contain transition-transform duration-300 hover:scale-105 sm:h-12 sm:max-w-[175px]"
+                    />
+                  )}
                 </li>
               ))}
             </ul>
