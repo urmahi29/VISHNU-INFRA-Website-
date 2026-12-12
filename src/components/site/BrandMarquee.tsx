@@ -41,7 +41,7 @@ export function BrandMarquee() {
                     alt={dup === 0 ? brand.name : ""}
                     title={brand.name}
                     loading="lazy"
-                    className="h-9 w-auto max-w-[140px] object-contain opacity-75 grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0 sm:h-11 sm:max-w-[165px]"
+                    className="h-9 w-auto max-w-[140px] object-contain transition-transform duration-300 hover:scale-105 sm:h-11 sm:max-w-[165px]"
                   />
                 </li>
               ))}
