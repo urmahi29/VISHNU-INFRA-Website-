@@ -1,5 +1,5 @@
 import { Crown, HardHat } from "lucide-react";
-import { leadership } from "@/data/site";
+import { company, leadership } from "@/data/site";
 import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "./Reveal";
 
@@ -15,23 +15,57 @@ export function Leadership() {
         />
 
         {/* Upper Box — Owner / Director */}
-        <div className="mx-auto mt-12 max-w-2xl">
+        <div className="mx-auto mt-12 max-w-3xl">
           <Reveal delay={100}>
-            <div className="card-industrial relative overflow-hidden p-8 sm:p-10 text-center border-2 border-primary/40 bg-background shadow-lg">
+            <div className="card-industrial relative overflow-hidden p-6 sm:p-8 border-2 border-primary/40 bg-background shadow-lg">
               <div className="absolute top-0 inset-x-0 h-1.5 bg-primary" />
-              
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1 text-xs font-bold uppercase tracking-[0.2em] text-primary">
-                <Crown className="h-4 w-4" />
-                <span>{leadership.owner.role}</span>
-              </div>
 
-              <h3 className="mt-4 font-display text-3xl font-extrabold uppercase tracking-wide text-foreground sm:text-4xl">
-                {leadership.owner.name}
-              </h3>
-              
-              <p className="mt-2 text-sm text-muted-foreground uppercase tracking-widest">
-                Vishnu Infra Construction & Infrastructure
-              </p>
+              <div className="flex flex-col items-center gap-6 text-center sm:flex-row sm:items-center sm:gap-8 sm:text-left">
+                <div className="relative shrink-0">
+                  <div className="h-36 w-36 overflow-hidden border-2 border-primary/40 bg-secondary p-1 shadow-md sm:h-44 sm:w-44">
+                    <img
+                      src={leadership.owner.image}
+                      alt={`${leadership.owner.name} — ${leadership.owner.role}, ${company.brand}`}
+                      className="h-full w-full object-cover object-top"
+                    />
+                  </div>
+                  <span
+                    className="pointer-events-none absolute -left-1.5 -top-1.5 h-4 w-4 border-l-2 border-t-2 border-primary"
+                    aria-hidden
+                  />
+                  <span
+                    className="pointer-events-none absolute -bottom-1.5 -right-1.5 h-4 w-4 border-b-2 border-r-2 border-primary"
+                    aria-hidden
+                  />
+                </div>
+
+                <div className="flex-1">
+                  <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1 text-xs font-bold uppercase tracking-[0.2em] text-primary">
+                    <Crown className="h-4 w-4" aria-hidden />
+                    <span>{leadership.owner.role}</span>
+                  </div>
+
+                  <h3 className="mt-4 font-display text-3xl font-extrabold uppercase tracking-wide text-foreground sm:text-4xl">
+                    {leadership.owner.name}
+                  </h3>
+
+                  <p className="mt-2 text-sm font-medium uppercase tracking-widest text-muted-foreground">
+                    {company.brand} {company.tagline}
+                  </p>
+
+                  <div className="mt-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 border-t border-border/70 pt-3 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground sm:justify-start">
+                    <span>Est. {company.established}</span>
+                    <span className="text-primary" aria-hidden>
+                      •
+                    </span>
+                    <span>{company.experienceYears} Years Experience</span>
+                    <span className="text-primary" aria-hidden>
+                      •
+                    </span>
+                    <span>Pali, Rajasthan</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </Reveal>
         </div>

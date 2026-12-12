@@ -43,6 +43,7 @@ import gallerySite2 from "@/assets/gallery-site-2.jpg";
 import galleryInfra1 from "@/assets/gallery-infra-1.jpg";
 import galleryInfra2 from "@/assets/gallery-infra-2.jpg";
 import galleryInfra3 from "@/assets/gallery-infra-3.jpg";
+import ownerLaduramVishnoi from "@/assets/owner-laduram-vishnoi.jpg";
 
 export const images = {
   heroHighway,
@@ -82,6 +83,7 @@ export const images = {
   galleryInfra1,
   galleryInfra2,
   galleryInfra3,
+  ownerLaduramVishnoi,
 };
 
 export const company = {
@@ -553,6 +555,7 @@ export const leadership = {
   owner: {
     name: "Laduram Ji Vishnoi",
     role: "Director / Owner",
+    image: ownerLaduramVishnoi,
   },
   teamTitle: "Managers & Site Handlers",
   team: [
