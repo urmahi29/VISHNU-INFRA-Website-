@@ -7,6 +7,7 @@ import { Reveal } from "@/components/site/Reveal";
 import { StatsStrip } from "@/components/site/StatsStrip";
 import { WhyChoose } from "@/components/site/WhyChoose";
 import { Leadership } from "@/components/site/Leadership";
+import { BrandMarquee } from "@/components/site/BrandMarquee";
 import { CTASection } from "@/components/site/CTASection";
 
 const title = "About Vishnu Infra | Infrastructure Company in Pali, Rajasthan";
@@ -104,6 +105,7 @@ function About() {
 
       <Leadership />
       <WhyChoose />
+      <BrandMarquee />
       <CTASection />
     </>
   );

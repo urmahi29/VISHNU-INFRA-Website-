@@ -12,6 +12,7 @@ import { GalleryGrid } from "@/components/site/GalleryGrid";
 import { Leadership } from "@/components/site/Leadership";
 import { ClientsSection } from "@/components/site/ClientsSection";
 import { FaqAccordion } from "@/components/site/FaqAccordion";
+import { BrandMarquee } from "@/components/site/BrandMarquee";
 import { CTASection } from "@/components/site/CTASection";
 import { workProcess } from "@/data/site";
 
@@ -250,6 +251,7 @@ function Home() {
         </div>
       </section>
 
+      <BrandMarquee />
       <CTASection />
     </>
   );

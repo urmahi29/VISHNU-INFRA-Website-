@@ -44,6 +44,18 @@ import galleryInfra1 from "@/assets/gallery-infra-1.jpg";
 import galleryInfra2 from "@/assets/gallery-infra-2.jpg";
 import galleryInfra3 from "@/assets/gallery-infra-3.jpg";
 import ownerLaduramVishnoi from "@/assets/owner-laduram-vishnoi.jpg";
+import brandAmmann from "@/assets/brands/ammann.svg";
+import brandAshokLeyland from "@/assets/brands/ashok-leyland.svg";
+import brandBharatBenz from "@/assets/brands/bharatbenz.svg";
+import brandCase from "@/assets/brands/case.svg";
+import brandCat from "@/assets/brands/cat.svg";
+import brandEicher from "@/assets/brands/eicher.png";
+import brandHamm from "@/assets/brands/hamm.png";
+import brandHitachi from "@/assets/brands/hitachi.svg";
+import brandKobelco from "@/assets/brands/kobelco.svg";
+import brandLnt from "@/assets/brands/lnt.svg";
+import brandSany from "@/assets/brands/sany.svg";
+import brandTata from "@/assets/brands/tata.svg";
 
 export const images = {
   heroHighway,
@@ -598,4 +610,19 @@ export const projectTypes = [
   "Machinery Rental",
   "Road Infrastructure",
   "Other",
+] as const;
+
+export const partnerBrands = [
+  { name: "BharatBenz", logo: brandBharatBenz },
+  { name: "Kobelco", logo: brandKobelco },
+  { name: "L&T (Larsen & Toubro)", logo: brandLnt },
+  { name: "HAMM", logo: brandHamm },
+  { name: "Ammann", logo: brandAmmann },
+  { name: "CAT (Caterpillar)", logo: brandCat },
+  { name: "CASE Construction", logo: brandCase },
+  { name: "Hitachi", logo: brandHitachi },
+  { name: "Tata Motors", logo: brandTata },
+  { name: "SANY", logo: brandSany },
+  { name: "Eicher", logo: brandEicher },
+  { name: "Ashok Leyland", logo: brandAshokLeyland },
 ] as const;
