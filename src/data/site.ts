@@ -46,7 +46,7 @@ import galleryInfra3 from "@/assets/gallery-infra-3.jpg";
 import ownerLaduramVishnoi from "@/assets/owner-laduram-vishnoi.jpg";
 import brandAmmann from "@/assets/brands/ammann.svg";
 import brandAshokLeyland from "@/assets/brands/ashok-leyland.svg";
-import brandBharatBenz from "@/assets/brands/bharatbenz.svg";
+import brandBharatBenz from "@/assets/brands/bharatbenz.png";
 import brandCase from "@/assets/brands/case.svg";
 import brandCat from "@/assets/brands/cat.svg";
 import brandEicher from "@/assets/brands/eicher.png";
