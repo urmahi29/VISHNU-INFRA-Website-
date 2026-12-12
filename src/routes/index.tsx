@@ -238,6 +238,7 @@ function Home() {
 
       <Leadership />
       <ClientsSection />
+      <BrandMarquee />
 
       {/* FAQ */}
       <section className="bg-secondary">
@@ -251,7 +252,6 @@ function Home() {
         </div>
       </section>
 
-      <BrandMarquee />
       <CTASection />
     </>
   );
