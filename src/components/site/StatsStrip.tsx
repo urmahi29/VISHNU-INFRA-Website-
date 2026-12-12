@@ -4,9 +4,9 @@ import { Reveal } from "./Reveal";
 type StatItem = { label: string; value?: number; suffix?: string; text?: string };
 
 const items: StatItem[] = [
-  { value: 20, suffix: "+", label: "Years of Experience" },
+  { value: 12, suffix: "+", label: "Years of Experience" },
   { value: 18, suffix: "+", label: "Completed Projects" },
-  { value: 2006, suffix: "", label: "Established" },
+  { value: 2014, suffix: "", label: "Established" },
   { text: "Government & PWD", label: "Project Experience" },
 ];
 

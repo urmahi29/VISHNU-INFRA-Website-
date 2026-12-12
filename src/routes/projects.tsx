@@ -42,7 +42,7 @@ function Projects() {
           <div className="grid gap-px bg-border sm:grid-cols-2">
             {[
               { value: 18, label: "Completed Projects" },
-              { value: 20, label: "Years Experience" },
+              { value: 12, label: "Years Experience" },
             ].map((s, i) => (
               <Reveal key={s.label} delay={i * 100}>
                 <div className="bg-card px-8 py-10 text-center">

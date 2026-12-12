@@ -102,8 +102,8 @@ export const company = {
   name: "VISHNU INFRA",
   brand: "Vishnu Infra",
   tagline: "Construction & Infrastructure",
-  established: "2006",
-  experienceYears: "20+",
+  established: "2014",
+  experienceYears: "12+",
   completedProjects: "18+",
   address: "Pali, Rajasthan – 306401, India",
   phone: "+91 9829933255",
@@ -132,9 +132,9 @@ export const navLinks = [
 ] as const;
 
 export const stats = [
-  { value: 20, suffix: "+", label: "Years of Experience" },
+  { value: 12, suffix: "+", label: "Years of Experience" },
   { value: 18, suffix: "+", label: "Completed Projects" },
-  { value: 2006, suffix: "", label: "Established", plain: true },
+  { value: 2014, suffix: "", label: "Established", plain: true },
   { value: 0, suffix: "", label: "Project Experience", text: "Government & PWD" },
 ] as const;
 
@@ -271,8 +271,8 @@ export const services: {
 
 export const whyChooseUs = [
   {
-    title: "20+ Years of Experience",
-    description: "Established in 2006 with two decades of construction experience.",
+    title: "12+ Years of Experience",
+    description: "Established in 2014 with over a decade of construction experience.",
     icon: "calendar",
   },
   {
@@ -590,7 +590,7 @@ export const faqs = [
   },
   {
     q: "When was Vishnu Infra established?",
-    a: "Vishnu Infra was established in 2006.",
+    a: "Vishnu Infra was established in 2014.",
   },
   {
     q: "Does Vishnu Infra work on government projects?",

@@ -79,7 +79,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Vishnu Infra is a construction and infrastructure company established in 2006 and based in Pali, Rajasthan, specializing in road, highway and related infrastructure projects.",
+          "Vishnu Infra is a construction and infrastructure company established in 2014 and based in Pali, Rajasthan, specializing in road, highway and related infrastructure projects.",
       },
       { name: "author", content: "Vishnu Infra" },
       { property: "og:site_name", content: "Vishnu Infra" },
@@ -109,8 +109,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "GeneralContractor",
           name: "Vishnu Infra",
           description:
-            "Construction and infrastructure company established in 2006, based in Pali, Rajasthan, undertaking road and highway construction and government tender projects.",
-          foundingDate: "2006",
+            "Construction and infrastructure company established in 2014, based in Pali, Rajasthan, undertaking road and highway construction and government tender projects.",
+          foundingDate: "2014",
           telephone: "+91 9829933255",
           email: "Vishnuinfra.2900@gmail.com",
           address: {

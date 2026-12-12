@@ -18,7 +18,7 @@ import { workProcess } from "@/data/site";
 
 const title = "Vishnu Infra | Road & Highway Construction Company in Rajasthan";
 const description =
-  "Vishnu Infra is a construction and infrastructure company established in 2000 and based in Pali, Rajasthan, specializing in road, highway and related infrastructure projects.";
+  "Vishnu Infra is a construction and infrastructure company established in 2014 and based in Pali, Rajasthan, specializing in road, highway and related infrastructure projects.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
