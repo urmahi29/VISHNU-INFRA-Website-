@@ -21,6 +21,7 @@ import delhiMumbaiExpressway from "@/assets/delhi-mumbai-expressway.jpg";
 import hapurBypass from "@/assets/hapur-bypass.jpg";
 import akkalkotHighway from "@/assets/akkalkot-highway.jpg";
 import multaiHighway from "@/assets/multai-highway.jpg";
+import mahobaBypass from "@/assets/mahoba-bypass.jpg";
 import galleryRoad1 from "@/assets/gallery-road-1.jpg";
 import galleryRoad2 from "@/assets/gallery-road-2.jpg";
 import galleryRoad3 from "@/assets/gallery-road-3.jpg";
@@ -47,6 +48,7 @@ export const images = {
   delhiMumbaiExpressway,
   akkalkotHighway,
   multaiHighway,
+  mahobaBypass,
   galleryRoad1,
   galleryRoad2,
   galleryRoad3,
@@ -314,6 +316,12 @@ export const projects: Project[] = [
     status: "Ongoing",
     image: multaiHighway,
   },
+  {
+    name: "Mahoba Bypass Project",
+    category: "Highway",
+    status: "Ongoing",
+    image: mahobaBypass,
+  },
 ];
 
 /**
@@ -450,6 +458,7 @@ export const leadership = {
     { no: "02", name: "Kapil Vishnoi", role: "Manager & Site Handler" },
     { no: "03", name: "Pradeep Vishnoi", role: "Manager & Site Handler" },
     { no: "04", name: "Kalu Vishnoi", role: "Manager & Site Handler" },
+    { no: "05", name: "Omprakash Patel", role: "Manager & Site Handler" },
   ],
 };
 

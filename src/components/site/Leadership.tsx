@@ -37,7 +37,7 @@ export function Leadership() {
         </div>
 
         {/* Lower Section — Managers & Site Handlers */}
-        <div className="mx-auto mt-14 max-w-4xl">
+        <div className="mx-auto mt-14 max-w-6xl">
           <Reveal delay={200}>
             <div className="flex items-center justify-center gap-3 mb-8">
               <span className="h-px w-12 bg-primary/40" />
@@ -49,10 +49,10 @@ export function Leadership() {
             </div>
           </Reveal>
 
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
             {leadership.team.map((person, i) => (
-              <Reveal key={person.name} delay={250 + i * 80}>
-                <div className="card-industrial flex flex-col justify-between p-6 border border-border bg-background transition-all hover:border-primary/60 hover:shadow-md">
+              <Reveal key={person.name} delay={250 + i * 80} className="h-full">
+                <div className="card-industrial flex h-full flex-col justify-between p-6 border border-border bg-background transition-all hover:border-primary/60 hover:shadow-md">
                   <div>
                     <div className="flex items-center justify-between">
                       <span className="font-display text-xs font-extrabold tracking-widest text-primary/80">
