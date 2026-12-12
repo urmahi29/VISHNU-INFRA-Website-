@@ -571,11 +571,11 @@ export const leadership = {
   },
   teamTitle: "Managers & Site Handlers",
   team: [
-    { no: "01", name: "Shyam Vishnoi", role: "Manager & Site Handler" },
+    { no: "01", name: "Kalu Vishnoi", role: "Manager & Site Handler" },
     { no: "02", name: "Kapil Vishnoi", role: "Manager & Site Handler" },
     { no: "03", name: "Pradeep Vishnoi", role: "Manager & Site Handler" },
-    { no: "04", name: "Kalu Vishnoi", role: "Manager & Site Handler" },
-    { no: "05", name: "Omprakash Patel", role: "Manager & Site Handler" },
+    { no: "04", name: "Omprakash Patel", role: "Manager & Site Handler" },
+    { no: "05", name: "Shyam Vishnoi", role: "Manager & Site Handler" },
   ],
 };
 
