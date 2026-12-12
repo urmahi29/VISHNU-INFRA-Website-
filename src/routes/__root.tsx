@@ -112,7 +112,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             "Construction and infrastructure company established in 2014, based in Pali, Rajasthan, undertaking road and highway construction and government tender projects.",
           foundingDate: "2014",
           telephone: "+91 9829933255",
-          email: "Vishnuinfra.2900@gmail.com",
+          email: "vishnuinfra29@gmail.com",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Pali",

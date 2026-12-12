@@ -110,7 +110,7 @@ export const company = {
   phoneAlt: "+91 8412900229",
   phoneThird: "+91 90796 97415",
   whatsapp: "919829933255",
-  email: "Vishnuinfra.2900@gmail.com",
+  email: "vishnuinfra29@gmail.com",
   instagram: "https://www.instagram.com/vishnu_infra_29/",
   linkedin: "https://www.linkedin.com/in/vishnu-infra-4508a941b/",
 } as const;
